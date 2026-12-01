@@ -135,7 +135,7 @@
       <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/30">
         <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span> 最新发布
       </span>
-      <span>NovaPlayer <strong class="app-version-str">v1.2.0 正式版</strong> 现已发布：小窗播放、后台听音、选集连播跳过片头片尾与缩放手势升级！</span>
+      <span>NovaPlayer <strong class="app-version-str">v1.3.0 正式版</strong> 现已发布：文本与压缩包预览、音画延迟校准及双引擎体验升级！</span>
       <a href="#changelog" class="hidden sm:inline-flex items-center text-sky-400 hover:text-sky-300 font-medium ml-1 underline decoration-sky-400/40 underline-offset-4">查看日志 &rarr;</a>
     </div>
   </div>
@@ -152,7 +152,7 @@
         <div class="flex flex-col">
           <div class="flex items-center gap-2">
             <span class="text-xl font-extrabold tracking-tight text-white group-hover:text-sky-400 transition-colors">NovaPlayer</span>
-            <span class="app-version-badge px-2 py-0.5 text-[10px] font-bold rounded-full bg-white/10 text-sky-300 border border-white/15">v1.2.0</span>
+            <span class="app-version-badge px-2 py-0.5 text-[10px] font-bold rounded-full bg-white/10 text-sky-300 border border-white/15">v1.3.0</span>
           </div>
           <span class="text-[10px] text-slate-400 tracking-wider">专为局域网而生的流媒体播放器</span>
         </div>
@@ -579,7 +579,7 @@
       <!-- Timeline Cards -->
       <div class="relative pl-8 sm:pl-10 border-l border-sky-500/30 space-y-12">
         
-        <!-- v1.2.0 Item (Current Latest) -->
+        <!-- v1.3.0 Item (Current Latest) -->
         <div class="relative">
           <!-- Dot -->
           <div class="absolute -left-[41px] sm:-left-[49px] top-1.5 w-5 h-5 rounded-full bg-slate-900 border-2 border-sky-400 flex items-center justify-center">
@@ -589,8 +589,44 @@
           <div class="glass-card rounded-2xl p-6 sm:p-8">
             <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
               <div class="flex items-center gap-3">
-                <span class="text-xl font-bold text-white">v1.2.0 小窗播放、后台听音、选集连播跳过片头片尾与缩放手势升级</span>
+                <span class="text-xl font-bold text-white">v1.3.0 文本与压缩包预览、音画延迟校准及双引擎体验升级</span>
                 <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">当前最新</span>
+              </div>
+              <span class="text-xs text-slate-400">2026 年 12 月</span>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-slate-300">
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 font-bold">1.</span>
+                <span><strong>【内置文本与压缩包预览】</strong>新增文本查看器，可直接打开文档、Markdown、字幕与日志，支持编码自适应、关键字查找高亮、行号/换行开关、字号与护眼背景切换；新增压缩包查看器，无需解压即可直接浏览 ZIP/CBZ/APK 及多种 tar 压缩包（支持加密包输密码）并直看内部图片、文本与视频；</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 font-bold">2.</span>
+                <span><strong>【播放实用功能与操控优化】</strong>新增「睡眠定时关闭」（播完本集或 15~90 分钟定时暂停）与「画面比例」切换（适应画面 / 铺满屏幕 / 拉伸全屏）；全能引擎音轨面板新增「音画同步延迟校准」方便适配蓝牙耳机，控制栏显示时顶部附带当前系统时间与播放信息，同步完善片尾跳过防误触判定；</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 font-bold">3.</span>
+                <span><strong>【双引擎切换与屏幕常亮修复】</strong>修复使用系统原生引擎（ExoPlayer）播放视频时自动锁屏的问题，现在双引擎播放均保持屏幕常亮、暂停或退后台后自动释放；修复原生引擎切换至全能引擎（MPV）时从头播放的问题，切核保持当前进度、音量、倍速与内嵌字幕衔接；</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 font-bold">4.</span>
+                <span><strong>【缩略图、网络云盘与交互优化】</strong>修复部分本地及传统格式视频列表缩略图不显示问题，退出播放后自动补拉缺图；网络设备与云存储支持左右滑动切换分类；夸克网盘补全大目录分页拉取突破百条限制，优化流媒体起播衔接、目录面包屑与缓存清理范围，统一轻量自动消失提示条。</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- v1.2.0 Item -->
+        <div class="relative">
+          <!-- Dot -->
+          <div class="absolute -left-[41px] sm:-left-[49px] top-1.5 w-5 h-5 rounded-full bg-slate-900 border-2 border-slate-600 flex items-center justify-center">
+            <div class="w-2 h-2 rounded-full bg-slate-500"></div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 sm:p-8 opacity-80 hover:opacity-100 transition-opacity">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+              <div class="flex items-center gap-3">
+                <span class="text-xl font-bold text-white">v1.2.0 小窗播放、后台听音、选集连播跳过片头片尾与缩放手势升级</span>
               </div>
               <span class="text-xs text-slate-400">2026 年 11 月</span>
             </div>
@@ -655,46 +691,6 @@
               <li class="flex items-start gap-2.5">
                 <span class="text-sky-400 font-bold">5.</span>
                 <span><strong>【观影手势与多端适配细节】</strong>播放设置中新增「上下滑动切换视频」独立总开关，并在屏幕上下边缘设立防误触死区；优化音频字幕面板滑块交互；优化平板与横屏高分辨率下多选底部操作栏布局。</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- v1.1.1 Item -->
-        <div class="relative">
-          <!-- Dot -->
-          <div class="absolute -left-[41px] sm:-left-[49px] top-1.5 w-5 h-5 rounded-full bg-slate-900 border-2 border-slate-600 flex items-center justify-center">
-            <div class="w-2 h-2 rounded-full bg-slate-500"></div>
-          </div>
-
-          <div class="glass-card rounded-2xl p-6 sm:p-8 opacity-80 hover:opacity-100 transition-opacity">
-            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-              <div class="flex items-center gap-3">
-                <span class="text-xl font-bold text-white">v1.1.1 阿里云盘直通、网络串流播放、多存储聚合中心与沉浸微进度条</span>
-              </div>
-              <span class="text-xs text-slate-400">2026 年 10 月</span>
-            </div>
-
-            <ul class="space-y-2.5 text-sm text-slate-300">
-              <li class="flex items-start gap-2.5">
-                <span class="text-sky-400 font-bold">1.</span>
-                <span><strong>【多存储聚合中心（网络位置快捷抽屉）】</strong>主界面新增网络位置快捷管理抽屉，集中聚合 SMB、WebDAV、AList、阿里云盘与夸克网盘，支持一键切换、编辑与连通性检测；</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <span class="text-sky-400 font-bold">2.</span>
-                <span><strong>【正式接入阿里云盘】</strong>支持手机 App 扫码与网页端快捷授权，自动打通影视资源库与备份盘多级目录，支持原画直通播放与失效自动重试；</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <span class="text-sky-400 font-bold">3.</span>
-                <span><strong>【支持网络串流播放】</strong>新增网络串流播放面板，直接输入 HTTP / HTTPS / HLS 在线流媒体直链即可起播，自带串流历史与收藏；</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <span class="text-sky-400 font-bold">4.</span>
-                <span><strong>【播放器沉浸微进度条】</strong>全屏播放控制栏隐藏时可在屏幕最底部常驻极简超薄进度条（设置中支持自主开关）；</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <span class="text-sky-400 font-bold">5.</span>
-                <span><strong>【体验优化与兼容性增强】</strong>支持本地隐藏文件夹自定义显示；优化爱快 (iKuai) 等软路由 SMB 挂载稳定性与竖屏控制栏适配。</span>
               </li>
             </ul>
           </div>
@@ -840,7 +836,7 @@
       </div>
 
       <div class="mt-4 text-[11px] text-slate-400">
-        版本：NovaPlayer <span class="app-version-badge-plain">v1.2.0</span> (约 39.9MB)
+        版本：NovaPlayer <span class="app-version-badge-plain">v1.3.0</span> (约 40.1MB)
       </div>
     </div>
   </div>
